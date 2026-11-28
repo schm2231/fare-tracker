@@ -1,9 +1,16 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Las Vegas,LAS,USA,wknd,160,352,-54,Wed,2027-01-06,2027-01-09,3,F9,1,8,453,-65,305
-False,Dublin,DUB,Europe,wknd,582,1126,-48,Fri,2026-12-04,2026-12-06,2,United,2,7,,,
-False,Houston,IAH,USA,week,220,369,-40,Wed,2027-02-10,2027-02-17,7,Frontier,1,7,537,-59,491
-False,Miami,MIA,USA,wknd,152,206,-26,Sat,2027-01-16,2027-01-19,3,F9,1,8,498,-69,357
-False,Los Angeles,LAX,USA,week,195,264,-26,Sat,2027-01-30,2027-02-06,7,Frontier,1,8,634,-69,357
-False,Chicago,ORD,USA,week,145,191,-24,Thu,2027-01-14,2027-01-21,7,F9,1,8,427,-66,357
-False,Lisbon,LIS,Europe,wknd,646,838,-23,Thu,2027-03-04,2027-03-07,3,United,2,8,,,
-False,Montreal,YUL,Canada,wknd,466,591,-21,Fri,2026-12-11,2026-12-14,3,AA,1,8,,,
+False,Las Vegas,LAS,USA,wknd,160,350,-54,Wed,2027-01-06,2027-01-09,3,F9,1,9,453,-65,305
+False,San Francisco,SFO,USA,week,220,399,-45,Sat,2027-01-09,2027-01-16,7,Frontier,1,7,646,-66,571
+False,Calgary,YYC,Canada,week,330,579,-43,Wed,2027-04-14,2027-04-21,7,WestJet,2,8,,,
+False,New York,LGA,USA,week,218,381,-43,Tue,2027-01-05,2027-01-12,7,Frontier,1,9,593,-63,509
+False,Atlanta,ATL,USA,wknd,190,310,-39,Fri,2027-01-29,2027-02-01,3,Frontier,1,8,673,-72,236
+False,Dallas,DFW,USA,week,203,321,-37,Wed,2027-02-24,2027-03-03,7,American,0,9,550,-63,371
+False,Madrid,MAD,Europe,week,524,820,-36,Tue,2027-02-02,2027-02-09,7,American/British Airways,2,8,,,
+False,Portland,PDX,USA,week,340,485,-30,Sun,2027-02-28,2027-03-07,7,Frontier,1,8,595,-43,312
+False,Lisbon,LIS,Europe,week,589,814,-28,Sun,2027-01-31,2027-02-07,7,American/British Airways,2,7,,,
+False,San Diego,SAN,USA,wknd,261,352,-26,Fri,2027-01-15,2027-01-18,3,Frontier,1,7,568,-54,341
+False,Reykjavik,KEF,Europe,wknd,498,662,-25,Fri,2027-04-23,2027-04-26,3,Delta,1,7,,,
+False,Vancouver,YVR,Canada,wknd,426,559,-24,Sat,2027-05-08,2027-05-10,2,WestJet,2,9,,,
+False,Chicago,ORD,USA,week,145,191,-24,Thu,2027-01-14,2027-01-21,7,F9,1,9,427,-66,357
+False,Phoenix,PHX,USA,week,223,293,-24,Tue,2027-03-16,2027-03-23,7,Frontier,1,8,477,-53,336
+False,Montreal,YUL,Canada,wknd,466,583,-20,Fri,2026-12-11,2026-12-14,3,AA,1,9,,,
