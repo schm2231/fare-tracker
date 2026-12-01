@@ -1,10 +1,8 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Calgary,YYC,Canada,week,301,575,-48,Sun,2027-04-25,2027-05-02,7,WestJet,1,9,,,
-False,Las Vegas,LAS,USA,wknd,156,288,-46,Sun,2026-12-06,2026-12-09,3,F9,1,10,411,-62,272
-False,Houston,IAH,USA,wknd,198,348,-43,Fri,2027-01-22,2027-01-25,3,Frontier,1,9,537,-63,491
-False,Winnipeg,YWG,Canada,week,346,519,-33,Sun,2027-05-02,2027-05-09,7,WestJet,1,9,,,
-False,Zurich,ZRH,Europe,week,558,767,-27,Tue,2027-01-12,2027-01-19,7,United/SWISS,2,9,,,
-False,Los Angeles,LAX,USA,wknd,195,268,-27,Sat,2027-01-30,2027-02-01,2,Frontier,1,9,634,-69,357
-False,Zurich,ZRH,Europe,wknd,644,849,-24,Thu,2027-01-21,2027-01-24,3,United/SWISS,1,7,,,
-False,Chicago,ORD,USA,week,145,191,-24,Thu,2027-01-14,2027-01-21,7,F9,1,10,427,-66,357
-False,Amsterdam,AMS,Europe,wknd,945,1220,-23,Thu,2027-04-15,2027-04-18,3,Icelandair,1,9,,,
+False,Fort Lauderdale,FLL,USA,wknd,191,330,-42,Fri,2026-12-11,2026-12-13,2,F9,1,10,477,-60,300
+False,Orlando,MCO,USA,wknd,249,379,-34,Fri,2027-02-19,2027-02-22,3,Frontier,1,9,460,-46,338
+False,Washington DC,DCA,USA,wknd,250,379,-34,Sat,2027-01-30,2027-02-01,2,Frontier,1,11,521,-52,353
+False,Las Vegas,LAS,USA,wknd,152,226,-33,Sun,2026-12-06,2026-12-09,3,F9,1,11,411,-63,272
+False,Lisbon,LIS,Europe,week,589,814,-28,Sun,2027-02-21,2027-02-28,7,American/British Airways,2,9,,,
+False,Barcelona,BCN,Europe,week,568,748,-24,Wed,2027-02-03,2027-02-10,7,American/British Airways,2,10,,,
+False,Chicago,ORD,USA,week,145,191,-24,Thu,2027-01-14,2027-01-21,7,F9,1,11,427,-66,357
