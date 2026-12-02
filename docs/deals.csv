@@ -1,8 +1,15 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Fort Lauderdale,FLL,USA,wknd,191,330,-42,Fri,2026-12-11,2026-12-13,2,F9,1,10,477,-60,300
-False,Orlando,MCO,USA,wknd,249,379,-34,Fri,2027-02-19,2027-02-22,3,Frontier,1,9,460,-46,338
-False,Washington DC,DCA,USA,wknd,250,379,-34,Sat,2027-01-30,2027-02-01,2,Frontier,1,11,521,-52,353
-False,Las Vegas,LAS,USA,wknd,152,226,-33,Sun,2026-12-06,2026-12-09,3,F9,1,11,411,-63,272
-False,Lisbon,LIS,Europe,week,589,814,-28,Sun,2027-02-21,2027-02-28,7,American/British Airways,2,9,,,
-False,Barcelona,BCN,Europe,week,568,748,-24,Wed,2027-02-03,2027-02-10,7,American/British Airways,2,10,,,
-False,Chicago,ORD,USA,week,145,191,-24,Thu,2027-01-14,2027-01-21,7,F9,1,11,427,-66,357
+False,Phoenix,PHX,USA,wknd,133,262,-49,Sat,2027-01-16,2027-01-18,2,Frontier,1,12,477,-72,336
+False,Fort Lauderdale,FLL,USA,wknd,191,319,-40,Fri,2026-12-11,2026-12-13,2,F9,1,11,477,-60,300
+False,Houston,IAH,USA,wknd,203,320,-37,Sat,2027-01-23,2027-01-25,2,Frontier,1,11,537,-62,491
+False,Athens,ATH,Europe,week,590,902,-35,Wed,2027-02-03,2027-02-10,7,American/British Airways,2,11,,,
+False,Zurich,ZRH,Europe,week,537,752,-29,Tue,2027-02-09,2027-02-16,7,United/SWISS,1,10,,,
+False,New York,LGA,USA,week,280,381,-27,Tue,2027-01-12,2027-01-19,7,Frontier,1,12,593,-53,509
+False,Calgary,YYC,Canada,week,421,572,-26,Wed,2027-04-21,2027-04-28,7,Air Canada,1,10,,,
+False,Munich,MUC,Europe,week,614,813,-24,Wed,2027-01-13,2027-01-20,7,United,1,9,,,
+False,Boston,BOS,USA,wknd,260,340,-24,Sat,2027-01-09,2027-01-11,2,Frontier,1,11,631,-59,306
+False,Barcelona,BCN,Europe,wknd,667,868,-23,Fri,2027-01-15,2027-01-18,3,American/British Airways,2,12,,,
+False,Fort Lauderdale,FLL,USA,week,228,294,-23,Sat,2027-02-06,2027-02-13,7,Southwest,2,10,498,-54,357
+False,Chicago,ORD,USA,week,145,185,-22,Thu,2027-01-14,2027-01-21,7,F9,1,12,427,-66,357
+False,Houston,IAH,USA,week,269,339,-21,Sat,2027-01-02,2027-01-09,7,Frontier,1,11,537,-50,491
+False,Austin,AUS,USA,wknd,271,340,-20,Sat,2027-03-27,2027-03-29,2,United,1,12,549,-51,456
