@@ -1,18 +1,9 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Dallas,DFW,USA,week,76,268,-72,Thu,2027-01-07,2027-01-13,6,F9,0,12,550,-86,371
-False,Fort Lauderdale,FLL,USA,wknd,191,312,-39,Fri,2026-12-11,2026-12-13,2,F9,1,13,477,-60,300
-False,Houston,IAH,USA,week,204,332,-39,Tue,2027-02-16,2027-02-23,7,Frontier,1,13,537,-62,491
-False,Denver,DEN,USA,week,52,77,-32,Sat,2027-01-16,2027-01-23,7,F9,0,14,343,-85,261
-False,Denver,DEN,USA,wknd,124,182,-32,Thu,2027-03-04,2027-03-08,4,F9,0,14,343,-64,261
-False,Calgary,YYC,Canada,week,394,570,-31,Sun,2027-03-21,2027-03-28,7,WestJet,1,11,,,
-False,Washington DC,DCA,USA,wknd,255,370,-31,Thu,2027-01-21,2027-01-24,3,American,0,14,521,-51,353
-False,Nashville,BNA,USA,wknd,191,274,-30,Sat,2027-02-27,2027-03-01,2,Frontier,1,14,451,-58,240
-False,Honolulu,HNL,USA,wknd,530,752,-30,Sat,2027-01-30,2027-02-01,2,United,2,10,,,
-False,Winnipeg,YWG,Canada,wknd,389,540,-28,Fri,2027-02-19,2027-02-22,3,WestJet,1,11,,,
-False,Houston,IAH,USA,wknd,230,320,-28,Fri,2027-01-22,2027-01-25,3,Frontier,1,13,537,-57,491
-False,Austin,AUS,USA,wknd,245,340,-28,Sat,2027-02-27,2027-03-01,2,Frontier,1,14,549,-55,456
-False,San Francisco,SFO,USA,week,261,360,-28,Sun,2027-01-10,2027-01-17,7,Frontier,1,12,646,-60,571
-False,Calgary,YYC,Canada,wknd,321,428,-25,Fri,2027-05-14,2027-05-17,3,Air Canada,1,14,,,
-False,Las Vegas,LAS,USA,wknd,148,191,-23,Wed,2026-12-16,2026-12-20,4,SY,0,14,411,-64,272
-False,New York,LGA,USA,wknd,280,362,-23,Sat,2027-04-24,2027-04-26,2,Frontier,1,14,520,-46,265
-False,Fort Myers,RSW,USA,wknd,254,324,-22,Fri,2027-02-12,2027-02-15,3,WN,1,14,516,-51,367
+False,Dallas,DFW,USA,week,76,237,-68,Thu,2027-01-07,2027-01-13,6,F9,0,13,550,-86,371
+False,Fort Lauderdale,FLL,USA,wknd,191,310,-38,Fri,2026-12-11,2026-12-13,2,F9,1,14,477,-60,300
+False,Denver,DEN,USA,week,52,76,-32,Sat,2027-01-16,2027-01-23,7,F9,0,15,343,-85,261
+False,Denver,DEN,USA,wknd,124,182,-32,Thu,2027-03-04,2027-03-08,4,F9,0,15,343,-64,261
+False,Calgary,YYC,Canada,week,374,526,-29,Sat,2027-05-22,2027-05-29,7,Delta/WestJet,1,12,,,
+False,Washington DC,DCA,USA,wknd,261,361,-28,Fri,2027-01-29,2027-01-31,2,Frontier,1,15,521,-50,353
+False,Austin,AUS,USA,wknd,258,337,-23,Fri,2027-01-08,2027-01-10,2,Frontier,1,15,549,-53,456
+False,Salt Lake City,SLC,USA,wknd,298,377,-21,Fri,2027-02-19,2027-02-21,2,Frontier,1,15,750,-60,242
