@@ -1,17 +1,21 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
 False,Dallas,DFW,USA,week,76,203,-63,Thu,2027-01-07,2027-01-13,6,F9,0,15,550,-86,371
+False,Phoenix,PHX,USA,week,143,280,-49,Mon,2026-12-21,2026-12-26,5,SY,0,16,420,-66,279
 False,Los Angeles,LAX,USA,week,165,317,-48,Tue,2027-01-19,2027-01-26,7,Frontier,1,16,634,-74,357
 False,San Francisco,SFO,USA,week,205,360,-43,Wed,2027-01-20,2027-01-27,7,Frontier,1,14,646,-68,571
 False,Houston,IAH,USA,week,199,336,-41,Tue,2027-03-02,2027-03-09,7,Frontier,1,16,537,-63,491
 False,Las Vegas,LAS,USA,week,176,288,-39,Sun,2027-02-07,2027-02-12,5,F9,1,11,453,-61,305
 False,Austin,AUS,USA,wknd,208,337,-38,Sat,2027-01-16,2027-01-18,2,Frontier,1,17,549,-62,456
-False,Atlanta,ATL,USA,wknd,192,299,-36,Fri,2027-02-19,2027-02-22,3,Frontier,1,14,673,-71,236
+False,Atlanta,ATL,USA,wknd,187,299,-37,Fri,2027-02-19,2027-02-22,3,Frontier,1,14,673,-72,236
+False,Phoenix,PHX,USA,wknd,171,259,-34,Thu,2027-02-11,2027-02-15,4,WN,1,17,477,-64,336
 False,Denver,DEN,USA,week,52,76,-32,Sat,2027-01-16,2027-01-23,7,F9,0,17,343,-85,261
 False,Denver,DEN,USA,wknd,124,182,-32,Thu,2027-03-04,2027-03-08,4,F9,0,17,343,-64,261
 False,Washington DC,DCA,USA,wknd,231,332,-30,Fri,2027-02-19,2027-02-22,3,Frontier,1,17,521,-56,353
+False,Nashville,BNA,USA,week,197,282,-30,Wed,2027-01-13,2027-01-20,7,Frontier,1,14,451,-56,240
 False,New Orleans,MSY,USA,wknd,251,349,-28,Sat,2027-02-06,2027-02-10,4,F9,1,13,628,-60,511
+False,Portland,PDX,USA,week,335,458,-27,Wed,2027-01-27,2027-02-03,7,Frontier,1,16,595,-44,312
 False,Calgary,YYC,Canada,wknd,303,412,-26,Sat,2027-02-06,2027-02-08,2,WestJet,1,17,,,
-False,Nashville,BNA,USA,week,207,282,-26,Wed,2027-01-13,2027-01-20,7,Frontier,1,14,451,-54,240
+False,Calgary,YYC,Canada,week,340,452,-25,Sat,2027-04-10,2027-04-17,7,WestJet,1,14,,,
+False,New York,LGA,USA,wknd,265,350,-24,Thu,2027-01-14,2027-01-18,4,F9,1,17,593,-55,509
 False,Paris,CDG,Europe,week,721,920,-22,Thu,2027-03-25,2027-03-30,5,SK,2,17,,,
-False,Phoenix,PHX,USA,wknd,201,259,-22,Fri,2027-02-19,2027-02-23,4,F9,1,17,477,-58,336
 False,Fort Lauderdale,FLL,USA,week,223,280,-20,Sat,2027-01-30,2027-02-06,7,Southwest,1,15,498,-55,357
