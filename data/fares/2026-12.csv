@@ -1395,3 +1395,198 @@ observed,source,origin,dest,pattern,depart,return,nights,lead_days,price_usd,air
 2026-12-08,google,MSP,SCL,wknd-fri-mon,2026-12-25,2026-12-28,3,17,2090,United/COPA,2,831
 2026-12-08,google,MSP,SCL,wknd-fri-mon,2027-03-12,2027-03-15,3,94,1404,American,1,739
 2026-12-08,google,MSP,SCL,week-tue-tue,2027-04-27,2027-05-04,7,140,1292,Delta/LATAM,1,883
+2026-12-10,travelpayouts,MSP,DEN,week-sat-sat,2027-01-16,2027-01-23,7,37,52,F9,0,137
+2026-12-10,travelpayouts,MSP,DEN,wknd-thu-4n,2027-03-04,2027-03-08,4,84,124,F9,0,162
+2026-12-10,travelpayouts,MSP,PHX,week-mon-5n,2026-12-21,2026-12-26,5,11,146,SY,0,219
+2026-12-10,travelpayouts,MSP,PHX,wknd-thu-4n,2027-02-11,2027-02-15,4,63,171,WN,1,210
+2026-12-10,travelpayouts,MSP,PHX,wknd-fri-4n,2027-02-19,2027-02-23,4,71,201,F9,1,236
+2026-12-10,travelpayouts,MSP,PHX,wknd-wed-4n,2027-02-24,2027-02-28,4,76,239,F9,1,255
+2026-12-10,travelpayouts,MSP,PHX,wknd-fri-4n,2027-02-12,2027-02-16,4,64,253,F9,1,254
+2026-12-10,travelpayouts,MSP,PHX,wknd-thu-4n,2027-03-25,2027-03-29,4,105,262,F9,0,210
+2026-12-10,travelpayouts,MSP,PHX,wknd-fri-mon,2027-03-26,2027-03-29,3,106,262,F9,0,210
+2026-12-10,travelpayouts,MSP,LAS,wknd-wed-4n,2026-12-16,2026-12-20,4,6,148,SY,0,222
+2026-12-10,travelpayouts,MSP,LAS,wknd-thu-4n,2026-12-31,2027-01-04,4,21,150,WN,1,350
+2026-12-10,travelpayouts,MSP,LAS,wknd-thu-sun,2026-12-31,2027-01-03,3,21,259,SY,0,213
+2026-12-10,travelpayouts,MSP,LAS,wknd-fri-sun,2026-12-18,2026-12-20,2,8,265,SY,0,213
+2026-12-10,travelpayouts,MSP,LAS,week-sun-5n,2027-02-07,2027-02-12,5,59,176,F9,1,349
+2026-12-10,travelpayouts,MSP,LAS,wknd-thu-sun,2027-02-04,2027-02-07,3,56,221,F9,1,350
+2026-12-10,travelpayouts,MSP,LAS,wknd-thu-sun,2027-03-25,2027-03-28,3,105,261,F9,0,225
+2026-12-10,travelpayouts,MSP,ATL,wknd-tue-3n,2026-12-29,2027-01-01,3,19,285,SY,0,161
+2026-12-10,travelpayouts,MSP,ATL,week-tue-5n,2026-12-29,2027-01-03,5,19,315,F9,1,331
+2026-12-10,travelpayouts,MSP,ATL,wknd-tue-4n,2026-12-29,2027-01-02,4,19,330,F9,1,331
+2026-12-10,travelpayouts,MSP,DFW,week-fri-9n,2026-12-25,2027-01-03,9,15,194,F9,1,159
+2026-12-10,travelpayouts,MSP,DFW,wknd-fri-sun,2026-12-11,2026-12-13,2,1,280,AA,0,167
+2026-12-10,travelpayouts,MSP,LAX,wknd-sat-4n,2026-12-26,2026-12-30,4,16,462,F9,1,286
+2026-12-10,travelpayouts,MSP,LAX,week-mon-7n,2027-02-08,2027-02-15,7,60,302,F9,3,319
+2026-12-10,travelpayouts,MSP,MCO,week-sun-sun,2026-12-20,2026-12-27,7,10,278,F9,1,274
+2026-12-10,travelpayouts,MSP,MCO,week-tue-8n,2026-12-22,2026-12-30,8,12,346,F9,1,207
+2026-12-10,travelpayouts,MSP,SEA,week-wed-5n,2026-12-23,2026-12-28,5,13,268,SY,0,249
+2026-12-10,travelpayouts,MSP,LGA,wknd-thu-sun,2026-12-31,2027-01-03,3,21,510,F9,2,385
+2026-12-10,travelpayouts,MSP,LGA,wknd-thu-4n,2026-12-31,2027-01-04,4,21,518,F9,2,380
+2026-12-10,travelpayouts,MSP,LGA,wknd-wed-4n,2026-12-30,2027-01-03,4,20,595,F9,2,331
+2026-12-10,travelpayouts,MSP,LGA,week-wed-5n,2026-12-16,2026-12-21,5,6,615,F9,1,370
+2026-12-10,travelpayouts,MSP,LGA,week-fri-7n,2026-12-11,2026-12-18,7,1,620,F9,2,370
+2026-12-10,travelpayouts,MSP,LGA,wknd-thu-4n,2027-01-14,2027-01-18,4,35,265,F9,1,383
+2026-12-10,travelpayouts,MSP,LGA,wknd-fri-mon,2027-01-01,2027-01-04,3,22,475,WN,1,245
+2026-12-10,travelpayouts,MSP,LGA,wknd-fri-sun,2027-02-12,2027-02-14,2,64,314,F9,1,381
+2026-12-10,travelpayouts,MSP,BOS,week-sun-8n,2027-01-03,2027-01-11,8,24,318,F9,1,392
+2026-12-10,travelpayouts,MSP,BOS,week-mon-7n,2027-01-04,2027-01-11,7,25,333,F9,1,357
+2026-12-10,travelpayouts,MSP,BOS,week-mon-6n,2027-01-04,2027-01-10,6,25,354,F9,1,357
+2026-12-10,travelpayouts,MSP,BOS,wknd-sat-3n,2027-04-17,2027-04-20,3,128,459,WN,1,240
+2026-12-10,travelpayouts,MSP,DCA,wknd-tue-4n,2026-12-29,2027-01-02,4,19,251,UA,1,235
+2026-12-10,travelpayouts,MSP,FLL,week-sun-5n,2027-03-07,2027-03-12,5,87,358,F9,1,294
+2026-12-10,travelpayouts,MSP,RSW,week-sat-6n,2026-12-12,2026-12-18,6,2,336,SY,0,196
+2026-12-10,travelpayouts,MSP,RSW,wknd-tue-4n,2027-03-30,2027-04-03,4,110,345,SY,1,202
+2026-12-10,travelpayouts,MSP,IAH,wknd-fri-sun,2027-06-04,2027-06-06,2,176,469,AA,1,282
+2026-12-10,travelpayouts,MSP,MIA,wknd-fri-4n,2026-12-11,2026-12-15,4,1,347,F9,2,531
+2026-12-10,travelpayouts,MSP,MIA,week-fri-5n,2026-12-25,2026-12-30,5,15,380,F9,1,396
+2026-12-10,travelpayouts,MSP,MIA,wknd-sat-3n,2027-01-16,2027-01-19,3,37,187,F9,1,382
+2026-12-10,travelpayouts,MSP,MIA,wknd-thu-sun,2027-02-25,2027-02-28,3,77,254,F9,1,342
+2026-12-10,travelpayouts,MSP,MIA,wknd-thu-2n,2027-02-25,2027-02-27,2,77,276,SY,1,213
+2026-12-10,travelpayouts,MSP,MIA,week-sat-8n,2027-03-06,2027-03-14,8,86,493,SY,1,272
+2026-12-10,travelpayouts,MSP,BNA,wknd-sun-3n,2027-02-07,2027-02-10,3,59,217,SY,1,120
+2026-12-10,travelpayouts,MSP,MSY,wknd-sat-4n,2027-02-06,2027-02-10,4,58,251,F9,1,302
+2026-12-10,travelpayouts,MSP,LHR,week-wed-8n,2026-12-30,2027-01-07,8,20,1248,FI,3,710
+2026-12-10,travelpayouts,MSP,LHR,week-thu-7n,2027-01-07,2027-01-14,7,28,1122,F9,3,915
+2026-12-10,travelpayouts,MSP,LHR,week-wed-wed,2027-01-06,2027-01-13,7,27,1161,F9,3,880
+2026-12-10,travelpayouts,MSP,LHR,week-tue-tue,2027-01-05,2027-01-12,7,26,1210,F9,2,819
+2026-12-10,travelpayouts,MSP,LHR,week-mon-7n,2027-01-04,2027-01-11,7,25,1279,F9,2,797
+2026-12-10,travelpayouts,MSP,LHR,week-sun-sun,2027-01-03,2027-01-10,7,24,1312,SY,3,736
+2026-12-10,travelpayouts,MSP,CDG,week-thu-5n,2027-03-25,2027-03-30,5,105,721,SK,2,769
+2026-12-10,travelpayouts,MSP,CDG,wknd-thu-sun,2027-04-01,2027-04-04,3,112,1158,WS,2,775
+2026-12-10,google,MSP,DEN,week-wed-wed,2027-01-20,2027-01-27,7,41,177,Southwest,0,140
+2026-12-10,google,MSP,DEN,wknd-thu-sun,2027-03-11,2027-03-14,3,91,258,Frontier,0,162
+2026-12-10,google,MSP,DEN,wknd-fri-sun,2027-04-02,2027-04-04,2,113,265,Frontier,0,162
+2026-12-10,google,MSP,DEN,wknd-fri-sun,2027-04-09,2027-04-11,2,120,312,United,0,138
+2026-12-10,google,MSP,ORD,wknd-sat-mon,2026-12-12,2026-12-14,2,2,360,Frontier,1,316
+2026-12-10,google,MSP,ORD,week-sat-sat,2027-01-30,2027-02-06,7,51,158,Frontier,1,292
+2026-12-10,google,MSP,ORD,wknd-fri-mon,2027-02-05,2027-02-08,3,57,154,Frontier,1,309
+2026-12-10,google,MSP,PHX,week-wed-wed,2027-02-10,2027-02-17,7,62,155,Frontier,1,276
+2026-12-10,google,MSP,ATL,wknd-sat-mon,2026-12-26,2026-12-28,2,16,718,Southwest,1,195
+2026-12-10,google,MSP,DFW,week-sun-sun,2027-02-28,2027-03-07,7,80,297,Delta,0,170
+2026-12-10,google,MSP,DFW,week-sat-sat,2027-03-13,2027-03-20,7,93,333,United,1,260
+2026-12-10,google,MSP,DFW,wknd-thu-sun,2027-04-29,2027-05-02,3,140,469,Delta,0,168
+2026-12-10,google,MSP,LAX,week-sat-sat,2027-05-08,2027-05-15,7,149,319,Delta,0,250
+2026-12-10,google,MSP,LAX,wknd-sat-mon,2027-05-29,2027-05-31,2,170,339,United,1,337
+2026-12-10,google,MSP,MCO,week-wed-wed,2026-12-16,2026-12-23,7,6,280,Frontier,1,281
+2026-12-10,google,MSP,MCO,week-sat-sat,2027-01-16,2027-01-23,7,37,243,Frontier,1,327
+2026-12-10,google,MSP,MCO,week-tue-tue,2027-03-02,2027-03-09,7,82,201,Frontier,1,339
+2026-12-10,google,MSP,MCO,wknd-fri-mon,2027-03-12,2027-03-15,3,92,399,United,1,341
+2026-12-10,google,MSP,SEA,wknd-sat-mon,2027-03-06,2027-03-08,2,86,470,Frontier,1,353
+2026-12-10,google,MSP,SEA,wknd-fri-mon,2027-05-21,2027-05-24,3,162,417,Alaska,0,237
+2026-12-10,google,MSP,SFO,week-sat-sat,2027-01-30,2027-02-06,7,51,231,Frontier,1,309
+2026-12-10,google,MSP,SFO,wknd-sat-mon,2027-03-20,2027-03-22,2,100,405,Frontier,1,306
+2026-12-10,google,MSP,SFO,week-wed-wed,2027-05-05,2027-05-12,7,146,399,Alaska,1,334
+2026-12-10,google,MSP,LGA,week-sat-sat,2027-02-13,2027-02-20,7,65,393,American,1,267
+2026-12-10,google,MSP,DCA,week-wed-wed,2027-03-10,2027-03-17,7,90,280,Frontier,1,338
+2026-12-10,google,MSP,DCA,wknd-thu-sun,2027-04-29,2027-05-02,3,140,379,American,0,158
+2026-12-10,google,MSP,FLL,wknd-fri-mon,2027-03-26,2027-03-29,3,106,509,Southwest,2,365
+2026-12-10,google,MSP,FLL,wknd-fri-mon,2027-04-02,2027-04-05,3,113,319,Delta,1,344
+2026-12-10,google,MSP,TPA,week-tue-tue,2027-02-02,2027-02-09,7,54,168,Frontier,1,343
+2026-12-10,google,MSP,TPA,week-tue-tue,2027-03-23,2027-03-30,7,103,280,Frontier,1,269
+2026-12-10,google,MSP,TPA,wknd-thu-sun,2027-04-15,2027-04-18,3,126,380,Frontier,1,320
+2026-12-10,google,MSP,TPA,wknd-fri-mon,2027-04-16,2027-04-19,3,127,340,Frontier,1,260
+2026-12-10,google,MSP,RSW,week-tue-tue,2027-01-26,2027-02-02,7,47,259,Delta,0,212
+2026-12-10,google,MSP,SAN,week-wed-wed,2027-02-10,2027-02-17,7,62,216,Frontier,1,305
+2026-12-10,google,MSP,SAN,week-tue-tue,2027-04-13,2027-04-20,7,124,253,Frontier,1,354
+2026-12-10,google,MSP,SAN,wknd-sat-mon,2027-05-15,2027-05-17,2,156,339,Southwest,1,325
+2026-12-10,google,MSP,AUS,wknd-fri-mon,2027-01-01,2027-01-04,3,22,319,American,1,230
+2026-12-10,google,MSP,AUS,week-sat-sat,2027-04-03,2027-04-10,7,114,297,United,1,291
+2026-12-10,google,MSP,AUS,wknd-sat-mon,2027-04-17,2027-04-19,2,128,252,Frontier,1,277
+2026-12-10,google,MSP,IAH,wknd-thu-sun,2026-12-24,2026-12-27,3,14,415,Frontier,1,398
+2026-12-10,google,MSP,IAH,week-wed-wed,2027-03-03,2027-03-10,7,83,365,Delta,1,298
+2026-12-10,google,MSP,IAH,wknd-fri-mon,2027-03-19,2027-03-22,3,99,389,Frontier,1,301
+2026-12-10,google,MSP,MIA,wknd-thu-sun,2027-03-11,2027-03-14,3,91,427,Frontier,1,353
+2026-12-10,google,MSP,SLC,week-sun-sun,2026-12-13,2026-12-20,7,3,360,Frontier,1,228
+2026-12-10,google,MSP,SLC,week-sat-sat,2027-02-06,2027-02-13,7,58,371,United,1,241
+2026-12-10,google,MSP,SLC,wknd-thu-sun,2027-02-18,2027-02-21,3,70,300,Frontier,1,340
+2026-12-10,google,MSP,SLC,wknd-thu-sun,2027-04-22,2027-04-25,3,133,320,Frontier,1,340
+2026-12-10,google,MSP,PDX,wknd-thu-sun,2027-02-18,2027-02-21,3,70,334,Frontier,1,378
+2026-12-10,google,MSP,PDX,wknd-sat-mon,2027-04-10,2027-04-12,2,121,358,Frontier,1,314
+2026-12-10,google,MSP,PDX,wknd-fri-sun,2027-04-16,2027-04-18,2,127,433,Delta,0,224
+2026-12-10,google,MSP,PDX,week-tue-tue,2027-04-20,2027-04-27,7,131,483,United,1,305
+2026-12-10,google,MSP,BNA,wknd-fri-mon,2027-04-16,2027-04-19,3,127,375,Delta,0,134
+2026-12-10,google,MSP,BNA,wknd-thu-sun,2027-04-29,2027-05-02,3,140,440,Southwest,0,120
+2026-12-10,google,MSP,BNA,week-wed-wed,2027-05-19,2027-05-26,7,160,358,Frontier,1,309
+2026-12-10,google,MSP,MSY,week-sun-sun,2027-01-03,2027-01-10,7,24,300,Frontier,1,332
+2026-12-10,google,MSP,MSY,week-wed-wed,2027-01-13,2027-01-20,7,34,229,Frontier,1,294
+2026-12-10,google,MSP,MSY,wknd-thu-sun,2027-01-21,2027-01-24,3,42,300,Frontier,1,325
+2026-12-10,google,MSP,MSY,wknd-fri-sun,2027-03-26,2027-03-28,2,106,465,Frontier,1,296
+2026-12-10,google,MSP,HNL,wknd-fri-mon,2027-02-12,2027-02-15,3,64,779,Southwest,2,660
+2026-12-10,google,MSP,HNL,week-sun-sun,2027-04-11,2027-04-18,7,122,872,United/Alaska,2,649
+2026-12-10,google,MSP,HNL,week-sat-sat,2027-04-17,2027-04-24,7,128,615,United,2,655
+2026-12-10,google,MSP,HNL,wknd-thu-sun,2027-04-22,2027-04-25,3,133,720,Alaska,2,660
+2026-12-10,google,MSP,YYZ,wknd-fri-mon,2027-02-12,2027-02-15,3,64,588,American,1,213
+2026-12-10,google,MSP,YYZ,week-wed-wed,2027-04-07,2027-04-14,7,118,539,Delta,0,135
+2026-12-10,google,MSP,YYZ,week-sat-sat,2027-05-01,2027-05-08,7,142,514,Air Canada,1,239
+2026-12-10,google,MSP,YVR,wknd-fri-mon,2027-02-12,2027-02-15,3,64,659,Air Canada,1,453
+2026-12-10,google,MSP,YVR,wknd-fri-mon,2027-02-19,2027-02-22,3,71,554,WestJet,2,380
+2026-12-10,google,MSP,YVR,wknd-fri-mon,2027-03-12,2027-03-15,3,92,1019,Delta,1,346
+2026-12-10,google,MSP,YVR,wknd-fri-mon,2027-04-16,2027-04-19,3,127,741,Air Canada,1,420
+2026-12-10,google,MSP,YUL,wknd-fri-sun,2026-12-25,2026-12-27,2,15,860,Air Canada,1,216
+2026-12-10,google,MSP,YUL,wknd-fri-mon,2027-01-15,2027-01-18,3,36,599,American,1,266
+2026-12-10,google,MSP,YUL,wknd-fri-mon,2027-04-16,2027-04-19,3,127,697,Air Canada,1,210
+2026-12-10,google,MSP,YWG,week-tue-tue,2027-01-05,2027-01-12,7,26,582,WestJet,2,365
+2026-12-10,google,MSP,YWG,week-wed-wed,2027-03-31,2027-04-07,7,111,377,WestJet,2,380
+2026-12-10,google,MSP,YWG,wknd-fri-mon,2027-06-04,2027-06-07,3,176,694,WestJet,1,295
+2026-12-10,google,MSP,YYC,week-tue-tue,2027-04-06,2027-04-13,7,117,288,United,1,332
+2026-12-10,google,MSP,YYC,wknd-thu-sun,2027-06-10,2027-06-13,3,182,349,Air Canada,1,381
+2026-12-10,google,MSP,CDG,week-sun-sun,2027-02-07,2027-02-14,7,59,970,Alaska/Condor,2,943
+2026-12-10,google,MSP,CDG,wknd-thu-sun,2027-03-25,2027-03-28,3,105,1250,Alaska/Condor,2,926
+2026-12-10,google,MSP,CDG,wknd-fri-mon,2027-04-16,2027-04-19,3,127,1010,Alaska/Condor,2,915
+2026-12-10,google,MSP,AMS,wknd-thu-sun,2026-12-24,2026-12-27,3,14,1370,Southwest/Icelandair,2,765
+2026-12-10,google,MSP,AMS,wknd-fri-mon,2027-01-29,2027-02-01,3,50,1262,United,1,623
+2026-12-10,google,MSP,AMS,wknd-fri-mon,2027-04-30,2027-05-03,3,141,1278,Southwest/Icelandair,2,720
+2026-12-10,google,MSP,FRA,week-wed-wed,2027-03-03,2027-03-10,7,83,1036,United/Turkish Airlines,2,927
+2026-12-10,google,MSP,FRA,week-wed-wed,2027-04-14,2027-04-21,7,125,880,Alaska/Condor,1,835
+2026-12-10,google,MSP,KEF,wknd-fri-mon,2027-04-30,2027-05-03,3,141,628,Delta,1,501
+2026-12-10,google,MSP,KEF,wknd-thu-sun,2027-06-03,2027-06-06,3,175,676,Delta,1,501
+2026-12-10,google,MSP,DUB,wknd-fri-mon,2026-12-25,2026-12-28,3,15,1651,Southwest/Icelandair,2,655
+2026-12-10,google,MSP,DUB,wknd-fri-mon,2027-01-08,2027-01-11,3,29,1201,Delta/KLM,2,666
+2026-12-10,google,MSP,DUB,wknd-sat-mon,2027-05-08,2027-05-10,2,149,1337,United,1,574
+2026-12-10,google,MSP,FCO,week-sun-sun,2027-01-03,2027-01-10,7,24,1425,KLM,1,610
+2026-12-10,google,MSP,FCO,week-wed-wed,2027-02-03,2027-02-10,7,55,918,Delta,1,646
+2026-12-10,google,MSP,FCO,week-tue-tue,2027-05-18,2027-05-25,7,159,1148,Air Canada/SWISS,2,691
+2026-12-10,google,MSP,FCO,week-sun-sun,2027-06-06,2027-06-13,7,178,1230,Alaska/Condor,2,949
+2026-12-10,google,MSP,BCN,week-tue-tue,2027-01-05,2027-01-12,7,26,839,American/British Airways,2,715
+2026-12-10,google,MSP,BCN,week-sun-sun,2027-02-14,2027-02-21,7,66,823,American/British Airways,2,705
+2026-12-10,google,MSP,BCN,week-tue-tue,2027-03-16,2027-03-23,7,96,803,United,2,709
+2026-12-10,google,MSP,MAD,week-wed-wed,2026-12-30,2027-01-06,7,20,1193,American,1,604
+2026-12-10,google,MSP,MAD,wknd-fri-sun,2027-03-26,2027-03-28,2,106,1381,United/Turkish Airlines,2,1007
+2026-12-10,google,MSP,MAD,week-wed-wed,2027-04-28,2027-05-05,7,139,725,American,1,710
+2026-12-10,google,MSP,LIS,wknd-fri-sun,2026-12-18,2026-12-20,2,8,1421,United,2,647
+2026-12-10,google,MSP,LIS,week-sun-sun,2027-01-17,2027-01-24,7,38,842,American,2,678
+2026-12-10,google,MSP,LIS,week-sat-sat,2027-02-13,2027-02-20,7,65,852,American,2,619
+2026-12-10,google,MSP,MUC,wknd-thu-sun,2027-02-25,2027-02-28,3,77,964,United,1,627
+2026-12-10,google,MSP,MUC,wknd-fri-mon,2027-03-05,2027-03-08,3,85,1102,American,1,692
+2026-12-10,google,MSP,MUC,week-wed-wed,2027-03-31,2027-04-07,7,111,912,American/British Airways,2,704
+2026-12-10,google,MSP,MUC,week-sat-sat,2027-05-29,2027-06-05,7,170,1201,Delta,1,605
+2026-12-10,google,MSP,ZRH,wknd-fri-mon,2027-04-16,2027-04-19,3,127,836,United/SWISS,1,637
+2026-12-10,google,MSP,ZRH,week-sat-sat,2027-05-22,2027-05-29,7,163,1188,American/British Airways,2,693
+2026-12-10,google,MSP,ZRH,week-sat-sat,2027-05-29,2027-06-05,7,170,1239,American/British Airways,2,690
+2026-12-10,google,MSP,ATH,week-sat-sat,2027-03-13,2027-03-20,7,93,1158,Delta,1,742
+2026-12-10,google,MSP,ATH,wknd-fri-sun,2027-06-04,2027-06-06,2,176,1460,Alaska/Condor/SKY express,2,1004
+2026-12-10,google,MSP,CPH,wknd-fri-mon,2026-12-11,2026-12-14,3,1,1253,United/Brussels Airlines,2,696
+2026-12-10,google,MSP,CPH,wknd-fri-sun,2027-01-29,2027-01-31,2,50,982,Delta/Scandinavian Airlines,1,630
+2026-12-10,google,MSP,CPH,wknd-sat-mon,2027-04-03,2027-04-05,2,114,1110,United/Turkish Airlines,2,920
+2026-12-10,google,MSP,CPH,wknd-sat-mon,2027-05-22,2027-05-24,2,163,1177,United/Turkish Airlines,2,924
+2026-12-10,google,MSP,ARN,wknd-sat-mon,2027-01-30,2027-02-01,2,51,815,Delta/Air France/Scandinavian Airlines,2,725
+2026-12-10,google,MSP,ARN,week-wed-wed,2027-04-07,2027-04-14,7,118,585,Delta,1,665
+2026-12-10,google,MSP,ARN,wknd-fri-sun,2027-04-09,2027-04-11,2,120,677,Discover Airlines/Austrian,2,735
+2026-12-10,google,MSP,BOG,wknd-sat-mon,2027-04-17,2027-04-19,2,128,698,Air Canada,1,480
+2026-12-10,google,MSP,BOG,week-tue-tue,2027-04-20,2027-04-27,7,131,734,Air Canada,2,580
+2026-12-10,google,MSP,LIM,week-wed-wed,2027-03-24,2027-03-31,7,104,1101,Delta/LATAM,1,570
+2026-12-10,google,MSP,LIM,wknd-fri-sun,2027-04-02,2027-04-04,2,113,1136,American,2,688
+2026-12-10,google,MSP,LIM,week-sat-sat,2027-04-03,2027-04-10,7,114,1126,Delta/LATAM,2,625
+2026-12-10,google,MSP,LIM,wknd-fri-sun,2027-05-14,2027-05-16,2,155,1050,Delta,1,563
+2026-12-10,google,MSP,GRU,wknd-sat-mon,2027-02-06,2027-02-08,2,58,1131,Air Canada,2,821
+2026-12-10,google,MSP,GRU,week-sat-sat,2027-02-13,2027-02-20,7,65,1488,United,2,819
+2026-12-10,google,MSP,GRU,wknd-fri-sun,2027-03-26,2027-03-28,2,106,1578,Air Canada,1,720
+2026-12-10,google,MSP,GRU,week-tue-tue,2027-03-30,2027-04-06,7,110,952,Air Canada,2,800
+2026-12-10,google,MSP,EZE,wknd-fri-mon,2027-01-15,2027-01-18,3,36,1443,American,2,848
+2026-12-10,google,MSP,EZE,wknd-thu-sun,2027-03-11,2027-03-14,3,91,1267,American,1,784
+2026-12-10,google,MSP,EZE,wknd-fri-mon,2027-03-19,2027-03-22,3,99,1356,American,1,795
+2026-12-10,google,MSP,EZE,wknd-fri-mon,2027-05-21,2027-05-24,3,162,1222,American,2,912
+2026-12-10,google,MSP,SCL,week-sat-sat,2027-01-02,2027-01-09,7,23,1764,American,1,744
+2026-12-10,google,MSP,SCL,week-wed-wed,2027-04-21,2027-04-28,7,132,1292,Delta/LATAM,1,712
+2026-12-10,google,MSP,SCL,week-wed-wed,2027-05-05,2027-05-12,7,146,1292,Delta/LATAM,1,712

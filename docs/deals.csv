@@ -1,21 +1,17 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Dallas,DFW,USA,week,76,203,-63,Thu,2027-01-07,2027-01-13,6,F9,0,15,550,-86,371
-False,Phoenix,PHX,USA,week,143,280,-49,Mon,2026-12-21,2026-12-26,5,SY,0,16,420,-66,279
-False,Los Angeles,LAX,USA,week,165,317,-48,Tue,2027-01-19,2027-01-26,7,Frontier,1,16,634,-74,357
-False,San Francisco,SFO,USA,week,205,360,-43,Wed,2027-01-20,2027-01-27,7,Frontier,1,14,646,-68,571
-False,Houston,IAH,USA,week,199,336,-41,Tue,2027-03-02,2027-03-09,7,Frontier,1,16,537,-63,491
-False,Las Vegas,LAS,USA,week,176,288,-39,Sun,2027-02-07,2027-02-12,5,F9,1,11,453,-61,305
-False,Austin,AUS,USA,wknd,208,337,-38,Sat,2027-01-16,2027-01-18,2,Frontier,1,17,549,-62,456
-False,Atlanta,ATL,USA,wknd,187,299,-37,Fri,2027-02-19,2027-02-22,3,Frontier,1,14,673,-72,236
-False,Phoenix,PHX,USA,wknd,171,259,-34,Thu,2027-02-11,2027-02-15,4,WN,1,17,477,-64,336
-False,Denver,DEN,USA,week,52,76,-32,Sat,2027-01-16,2027-01-23,7,F9,0,17,343,-85,261
-False,Denver,DEN,USA,wknd,124,182,-32,Thu,2027-03-04,2027-03-08,4,F9,0,17,343,-64,261
-False,Washington DC,DCA,USA,wknd,231,332,-30,Fri,2027-02-19,2027-02-22,3,Frontier,1,17,521,-56,353
-False,Nashville,BNA,USA,week,197,282,-30,Wed,2027-01-13,2027-01-20,7,Frontier,1,14,451,-56,240
-False,New Orleans,MSY,USA,wknd,251,349,-28,Sat,2027-02-06,2027-02-10,4,F9,1,13,628,-60,511
-False,Portland,PDX,USA,week,335,458,-27,Wed,2027-01-27,2027-02-03,7,Frontier,1,16,595,-44,312
-False,Calgary,YYC,Canada,wknd,303,412,-26,Sat,2027-02-06,2027-02-08,2,WestJet,1,17,,,
-False,Calgary,YYC,Canada,week,340,452,-25,Sat,2027-04-10,2027-04-17,7,WestJet,1,14,,,
-False,New York,LGA,USA,wknd,265,350,-24,Thu,2027-01-14,2027-01-18,4,F9,1,17,593,-55,509
-False,Paris,CDG,Europe,week,721,920,-22,Thu,2027-03-25,2027-03-30,5,SK,2,17,,,
-False,Fort Lauderdale,FLL,USA,week,223,280,-20,Sat,2027-01-30,2027-02-06,7,Southwest,1,15,498,-55,357
+False,Phoenix,PHX,USA,week,146,266,-45,Mon,2026-12-21,2026-12-26,5,SY,0,17,420,-65,279
+False,Las Vegas,LAS,USA,week,176,288,-39,Sun,2027-02-07,2027-02-12,5,F9,1,12,453,-61,305
+False,Calgary,YYC,Canada,week,288,422,-32,Tue,2027-04-06,2027-04-13,7,United,1,15,,,
+False,Denver,DEN,USA,week,52,76,-32,Sat,2027-01-16,2027-01-23,7,F9,0,18,343,-85,261
+False,Denver,DEN,USA,wknd,124,182,-32,Thu,2027-03-04,2027-03-08,4,F9,0,18,343,-64,261
+False,Phoenix,PHX,USA,wknd,171,252,-32,Thu,2027-02-11,2027-02-15,4,WN,1,18,477,-64,336
+False,San Francisco,SFO,USA,week,231,328,-30,Sat,2027-01-30,2027-02-06,7,Frontier,1,15,646,-64,571
+False,Sao Paulo,GRU,South America,week,952,1339,-29,Tue,2027-03-30,2027-04-06,7,Air Canada,2,17,,,
+False,New Orleans,MSY,USA,wknd,251,349,-28,Sat,2027-02-06,2027-02-10,4,F9,1,14,628,-60,511
+False,Winnipeg,YWG,Canada,week,377,516,-27,Wed,2027-03-31,2027-04-07,7,WestJet,2,17,,,
+False,Portland,PDX,USA,wknd,334,458,-27,Thu,2027-02-18,2027-02-21,3,Frontier,1,16,595,-44,312
+False,Sao Paulo,GRU,South America,wknd,1131,1516,-25,Sat,2027-02-06,2027-02-08,2,Air Canada,2,16,,,
+False,Austin,AUS,USA,wknd,252,337,-25,Sat,2027-04-17,2027-04-19,2,Frontier,1,18,505,-50,418
+False,San Diego,SAN,USA,week,216,288,-25,Wed,2027-02-10,2027-02-17,7,Frontier,1,15,568,-62,341
+False,Washington DC,DCA,USA,wknd,251,322,-22,Tue,2026-12-29,2027-01-02,4,UA,1,18,481,-48,389
+False,New York,LGA,USA,wknd,265,338,-21,Thu,2027-01-14,2027-01-18,4,F9,1,18,593,-55,509
