@@ -1,12 +1,12 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Houston,IAH,USA,week,168,336,-50,Tue,2027-01-26,2027-02-02,7,Frontier,1,18,537,-69,491
-False,Phoenix,PHX,USA,week,146,266,-45,Mon,2026-12-21,2026-12-26,5,SY,0,18,420,-65,279
-False,Las Vegas,LAS,USA,week,176,288,-39,Sun,2027-02-07,2027-02-12,5,F9,1,13,453,-61,305
-False,Washington DC,DCA,USA,wknd,206,312,-34,Wed,2027-04-07,2027-04-11,4,WN,1,19,465,-56,270
-False,Fort Lauderdale,FLL,USA,week,188,280,-33,Wed,2027-02-03,2027-02-10,7,Frontier,1,17,498,-62,357
-False,Denver,DEN,USA,wknd,124,182,-32,Thu,2027-03-04,2027-03-08,4,F9,0,19,343,-64,261
-False,Phoenix,PHX,USA,wknd,171,246,-30,Thu,2027-02-11,2027-02-15,4,WN,1,19,477,-64,336
-False,Orlando,MCO,USA,wknd,268,379,-29,Fri,2027-03-05,2027-03-08,3,Frontier,1,16,460,-42,338
-False,San Diego,SAN,USA,wknd,215,304,-29,Fri,2027-01-08,2027-01-11,3,Frontier,1,16,568,-62,341
-False,New Orleans,MSY,USA,wknd,251,349,-28,Sat,2027-02-06,2027-02-10,4,F9,1,15,628,-60,511
-False,Los Angeles,LAX,USA,wknd,240,320,-25,Fri,2027-01-22,2027-01-24,2,Frontier,1,17,634,-62,357
+False,Salt Lake City,SLC,USA,week,163,370,-56,Tue,2027-01-12,2027-01-19,7,Frontier,1,18,750,-78,242
+False,Phoenix,PHX,USA,week,146,266,-45,Mon,2026-12-21,2026-12-26,5,SY,0,19,420,-65,279
+False,Las Vegas,LAS,USA,week,176,288,-39,Sun,2027-02-07,2027-02-12,5,F9,1,14,453,-61,305
+False,Portland,PDX,USA,wknd,290,458,-37,Sat,2027-02-20,2027-02-22,2,Frontier,1,18,595,-51,312
+False,Santiago,SCL,South America,week,850,1283,-34,Tue,2027-02-02,2027-02-09,7,Air Canada,1,18,,,
+False,Phoenix,PHX,USA,wknd,171,246,-30,Thu,2027-02-11,2027-02-15,4,WN,1,20,477,-64,336
+False,Washington DC,DCA,USA,wknd,206,286,-28,Wed,2027-04-07,2027-04-11,4,WN,1,20,465,-56,270
+False,New Orleans,MSY,USA,wknd,251,342,-27,Sat,2027-02-06,2027-02-10,4,F9,1,16,628,-60,511
+False,Los Angeles,LAX,USA,wknd,240,312,-23,Fri,2027-01-29,2027-02-01,3,Frontier,1,18,634,-62,357
+False,Houston,IAH,USA,wknd,253,330,-23,Fri,2027-01-08,2027-01-10,2,F9,2,18,537,-53,491
+False,Seattle,SEA,USA,wknd,275,347,-21,Sat,2027-01-16,2027-01-18,2,Frontier,1,20,521,-47,472

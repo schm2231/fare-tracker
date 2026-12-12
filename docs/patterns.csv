@@ -1,29 +1,29 @@
 pattern,label,pct_vs_typical,fares
-depart_day,Mon,-5,106
-depart_day,Tue,3,542
-depart_day,Wed,1,572
-depart_day,Thu,-2,631
-depart_day,Fri,3,1086
-depart_day,Sat,8,990
-depart_day,Sun,12,459
-return_day,Mon,3,1077
-return_day,Tue,0,572
-return_day,Wed,1,496
-return_day,Thu,-11,84
-return_day,Fri,-9,91
-return_day,Sat,8,513
-return_day,Sun,7,1553
-lead_time,< 2 wks,18,511
-lead_time,2-4 wks,16,603
-lead_time,1-2 mo,-6,841
-lead_time,2-3 mo,-12,627
-lead_time,3-4 mo,5,612
-lead_time,4+ mo,6,1192
-travel_month,2026-11,26,178
-travel_month,2026-12,16,1072
-travel_month,2027-01,-11,811
-travel_month,2027-02,-11,578
-travel_month,2027-03,7,588
-travel_month,2027-04,0,553
-travel_month,2027-05,11,552
-travel_month,2027-06,11,54
+depart_day,Mon,-6,111
+depart_day,Tue,3,558
+depart_day,Wed,1,595
+depart_day,Thu,-2,658
+depart_day,Fri,3,1122
+depart_day,Sat,8,1025
+depart_day,Sun,12,472
+return_day,Mon,3,1111
+return_day,Tue,0,592
+return_day,Wed,1,516
+return_day,Thu,-12,85
+return_day,Fri,-10,95
+return_day,Sat,8,537
+return_day,Sun,7,1605
+lead_time,< 2 wks,18,526
+lead_time,2-4 wks,16,632
+lead_time,1-2 mo,-7,867
+lead_time,2-3 mo,-12,655
+lead_time,3-4 mo,5,633
+lead_time,4+ mo,7,1228
+travel_month,2026-11,27,178
+travel_month,2026-12,16,1101
+travel_month,2027-01,-11,840
+travel_month,2027-02,-12,611
+travel_month,2027-03,7,606
+travel_month,2027-04,0,574
+travel_month,2027-05,11,570
+travel_month,2027-06,15,61
