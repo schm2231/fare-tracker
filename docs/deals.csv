@@ -13,5 +13,6 @@ False,Los Angeles,LAX,USA,wknd,226,309,-27,Mon,2027-02-01,2027-02-04,3,F9,2,22,6
 False,New York,LGA,USA,week,280,381,-27,Tue,2027-03-09,2027-03-16,7,Frontier,1,24,593,-53,509
 False,Washington DC,DCA,USA,wknd,189,260,-27,Tue,2026-12-29,2027-01-02,4,WN,2,24,481,-61,389
 False,Vancouver,YVR,Canada,wknd,419,559,-25,Thu,2027-04-22,2027-04-25,3,United,1,23,,,
+False,Austin,AUS,USA,week,188,252,-25,Wed,2027-02-17,2027-02-24,7,Frontier,1,19,549,-66,456
 False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,23,,,
 False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,24,410,-44,294
