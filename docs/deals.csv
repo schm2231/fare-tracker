@@ -1,23 +1,17 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Houston,IAH,USA,week,146,336,-56,Sat,2027-01-30,2027-02-07,8,F9,1,22,537,-73,491
-False,Orlando,MCO,USA,wknd,171,379,-55,Tue,2027-02-09,2027-02-13,4,F9,1,20,460,-63,338
-False,Amsterdam,AMS,Europe,wknd,570,1145,-50,Thu,2027-01-28,2027-01-30,2,SK,2,19,,,
-False,Austin,AUS,USA,wknd,177,340,-48,Sat,2027-02-06,2027-02-08,2,Frontier,1,22,549,-68,456
-False,Phoenix,PHX,USA,week,146,266,-45,Mon,2026-12-21,2026-12-26,5,SY,0,22,420,-65,279
-False,Winnipeg,YWG,Canada,week,287,516,-44,Thu,2027-05-13,2027-05-18,5,WS,2,21,,,
-False,Vancouver,YVR,Canada,wknd,327,570,-43,Sat,2027-04-10,2027-04-12,2,United,1,22,,,
-False,Las Vegas,LAS,USA,week,173,288,-40,Sun,2027-02-07,2027-02-12,5,F9,1,17,453,-62,305
-False,Los Angeles,LAX,USA,week,165,276,-40,Wed,2027-01-20,2027-01-27,7,Frontier,1,22,634,-74,357
-False,Orlando,MCO,USA,week,143,233,-39,Sat,2027-01-30,2027-02-06,7,F9,1,23,460,-69,338
-False,Vancouver,YVR,Canada,week,370,575,-36,Wed,2027-04-14,2027-04-21,7,WestJet,1,21,,,
-False,London,LHR,Europe,week,632,941,-33,Wed,2027-03-24,2027-03-29,5,SK,2,23,,,
-False,Winnipeg,YWG,Canada,wknd,339,498,-32,Fri,2027-03-19,2027-03-21,2,WestJet,1,20,,,
-False,Atlanta,ATL,USA,wknd,199,288,-31,Fri,2027-01-29,2027-02-01,3,Southwest,1,19,673,-70,236
-False,Los Angeles,LAX,USA,wknd,226,315,-28,Mon,2027-02-01,2027-02-04,3,F9,2,21,634,-64,357
-False,Washington DC,DCA,USA,wknd,189,261,-28,Tue,2026-12-29,2027-01-02,4,WN,2,23,481,-61,389
-False,Austin,AUS,USA,week,186,258,-28,Tue,2027-02-23,2027-03-02,7,Frontier,1,18,549,-66,456
-False,Fort Lauderdale,FLL,USA,week,208,280,-26,Wed,2027-02-24,2027-03-03,7,Frontier,1,21,498,-58,357
-False,Portland,PDX,USA,week,340,458,-26,Sun,2027-02-28,2027-03-07,7,Frontier,1,19,595,-43,312
-False,Toronto,YYZ,Canada,week,360,479,-25,Tue,2027-02-02,2027-02-08,6,F9,2,22,,,
-False,Nashville,BNA,USA,week,222,296,-25,Wed,2027-01-27,2027-02-03,7,Frontier,1,18,451,-51,240
-False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,23,410,-44,294
+False,Houston,IAH,USA,week,146,332,-56,Sat,2027-01-30,2027-02-07,8,F9,1,23,537,-73,491
+False,Orlando,MCO,USA,wknd,171,379,-55,Tue,2027-02-09,2027-02-13,4,F9,1,21,460,-63,338
+False,Amsterdam,AMS,Europe,wknd,570,1144,-50,Thu,2027-01-28,2027-01-30,2,SK,2,20,,,
+False,Phoenix,PHX,USA,week,146,266,-45,Mon,2026-12-21,2026-12-26,5,SY,0,23,420,-65,279
+False,Winnipeg,YWG,Canada,week,287,516,-44,Thu,2027-05-13,2027-05-18,5,WS,2,22,,,
+False,Las Vegas,LAS,USA,week,173,284,-39,Sun,2027-02-07,2027-02-12,5,F9,1,18,453,-62,305
+False,Vancouver,YVR,Canada,week,353,572,-38,Sat,2027-05-29,2027-06-05,7,WestJet,1,22,,,
+False,Orlando,MCO,USA,week,143,230,-38,Sat,2027-01-30,2027-02-06,7,F9,1,24,460,-69,338
+False,London,LHR,Europe,week,632,940,-33,Wed,2027-03-24,2027-03-29,5,SK,2,24,,,
+False,Winnipeg,YWG,Canada,wknd,354,491,-28,Sat,2027-04-24,2027-04-26,2,WestJet,2,21,,,
+False,Los Angeles,LAX,USA,wknd,226,309,-27,Mon,2027-02-01,2027-02-04,3,F9,2,22,634,-64,357
+False,New York,LGA,USA,week,280,381,-27,Tue,2027-03-09,2027-03-16,7,Frontier,1,24,593,-53,509
+False,Washington DC,DCA,USA,wknd,189,260,-27,Tue,2026-12-29,2027-01-02,4,WN,2,24,481,-61,389
+False,Vancouver,YVR,Canada,wknd,419,559,-25,Thu,2027-04-22,2027-04-25,3,United,1,23,,,
+False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,23,,,
+False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,24,410,-44,294
