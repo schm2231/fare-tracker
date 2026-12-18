@@ -1,15 +1,17 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Orlando,MCO,USA,wknd,171,374,-54,Tue,2027-02-09,2027-02-13,4,F9,1,22,460,-63,338
-False,Houston,IAH,USA,week,146,310,-53,Sat,2027-01-30,2027-02-07,8,F9,1,24,537,-73,491
-False,Amsterdam,AMS,Europe,wknd,570,1143,-50,Thu,2027-01-28,2027-01-30,2,SK,2,21,,,
-False,Winnipeg,YWG,Canada,week,287,516,-44,Thu,2027-05-13,2027-05-18,5,WS,2,23,,,
-False,Barcelona,BCN,Europe,week,435,769,-43,Wed,2027-01-20,2027-01-28,8,UA,2,21,,,
-False,Phoenix,PHX,USA,week,153,264,-42,Mon,2026-12-21,2026-12-26,5,SY,0,24,420,-64,279
-False,Las Vegas,LAS,USA,week,173,279,-38,Sun,2027-02-07,2027-02-12,5,F9,1,19,453,-62,305
-False,Orlando,MCO,USA,week,143,228,-37,Sat,2027-01-30,2027-02-06,7,F9,1,25,460,-69,338
-False,London,LHR,Europe,week,632,939,-33,Wed,2027-03-24,2027-03-29,5,SK,2,25,,,
-False,Washington DC,DCA,USA,wknd,189,260,-27,Tue,2026-12-29,2027-01-02,4,WN,2,25,481,-61,389
-False,New Orleans,MSY,USA,wknd,251,342,-27,Sat,2027-02-06,2027-02-10,4,F9,1,20,628,-60,511
-False,Los Angeles,LAX,USA,wknd,226,303,-25,Mon,2027-02-01,2027-02-04,3,F9,2,23,634,-64,357
-False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,24,,,
-False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,25,410,-44,294
+False,Orlando,MCO,USA,wknd,171,369,-54,Tue,2027-02-09,2027-02-13,4,F9,1,23,460,-63,338
+False,Amsterdam,AMS,Europe,wknd,570,1139,-50,Thu,2027-01-28,2027-01-30,2,SK,2,22,,,
+False,Houston,IAH,USA,week,146,289,-49,Sat,2027-01-30,2027-02-07,8,F9,1,25,537,-73,491
+False,Winnipeg,YWG,Canada,week,287,504,-43,Thu,2027-05-13,2027-05-18,5,WS,2,24,,,
+False,Barcelona,BCN,Europe,week,435,769,-43,Wed,2027-01-20,2027-01-28,8,UA,2,22,,,
+False,Phoenix,PHX,USA,week,153,261,-41,Mon,2026-12-21,2026-12-26,5,SY,0,25,420,-64,279
+False,Bogota,BOG,South America,wknd,517,775,-33,Sat,2027-02-20,2027-02-22,2,Frontier,1,21,,,
+False,Orlando,MCO,USA,week,143,214,-33,Sat,2027-01-30,2027-02-06,7,F9,1,26,460,-69,338
+False,Austin,AUS,USA,wknd,233,340,-31,Fri,2027-02-05,2027-02-08,3,Frontier,1,24,549,-58,456
+False,Las Vegas,LAS,USA,week,173,248,-30,Sun,2027-02-07,2027-02-12,5,F9,1,20,453,-62,305
+False,London,LHR,Europe,week,632,893,-29,Wed,2027-03-24,2027-03-29,5,SK,2,26,,,
+False,Fort Lauderdale,FLL,USA,week,208,278,-25,Tue,2027-03-02,2027-03-09,7,Frontier,1,24,498,-58,357
+False,New Orleans,MSY,USA,wknd,251,335,-25,Sat,2027-02-06,2027-02-10,4,F9,1,21,628,-60,511
+False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,25,,,
+False,Los Angeles,LAX,USA,wknd,226,290,-22,Mon,2027-02-01,2027-02-04,3,F9,2,24,634,-64,357
+False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,26,410,-44,294

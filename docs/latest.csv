@@ -1,38 +1,54 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Orlando,MCO,USA,week,143,228,-37,Sat,2027-01-30,2027-02-06,7,F9,1,25,460,-69,338
-False,Houston,IAH,USA,week,146,310,-53,Sat,2027-01-30,2027-02-07,8,F9,1,24,537,-73,491
-False,Phoenix,PHX,USA,week,153,264,-42,Mon,2026-12-21,2026-12-26,5,SY,0,24,420,-64,279
-False,Orlando,MCO,USA,wknd,171,374,-54,Tue,2027-02-09,2027-02-13,4,F9,1,22,460,-63,338
-False,Las Vegas,LAS,USA,week,173,279,-38,Sun,2027-02-07,2027-02-12,5,F9,1,19,453,-62,305
-False,Las Vegas,LAS,USA,wknd,175,160,9,Thu,2026-12-31,2027-01-03,3,SY,0,25,411,-57,272
-False,Miami,MIA,USA,wknd,178,178,0,Sat,2027-01-16,2027-01-19,3,F9,1,25,498,-64,357
-False,Washington DC,DCA,USA,wknd,189,260,-27,Tue,2026-12-29,2027-01-02,4,WN,2,25,481,-61,389
-False,Tampa,TPA,USA,wknd,189,167,13,Thu,2027-01-28,2027-01-31,3,F9,1,25,445,-58,325
-False,Nashville,BNA,USA,wknd,198,238,-17,Thu,2027-02-18,2027-02-21,3,SY,0,25,451,-56,240
-False,Phoenix,PHX,USA,wknd,202,225,-10,Wed,2027-02-24,2027-02-28,4,F9,0,25,477,-58,336
-False,Tampa,TPA,USA,week,221,184,20,Tue,2027-04-06,2027-04-13,7,Frontier,1,22,406,-46,279
-False,Los Angeles,LAX,USA,wknd,226,303,-25,Mon,2027-02-01,2027-02-04,3,F9,2,23,634,-64,357
-False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,25,410,-44,294
-False,Los Angeles,LAX,USA,week,243,246,-1,Mon,2027-02-08,2027-02-15,7,F9,1,24,634,-62,357
-False,New Orleans,MSY,USA,wknd,251,342,-27,Sat,2027-02-06,2027-02-10,4,F9,1,20,628,-60,511
-False,Houston,IAH,USA,wknd,253,280,-10,Fri,2027-01-08,2027-01-10,2,F9,2,23,537,-53,491
-False,New Orleans,MSY,USA,week,254,245,4,Fri,2027-02-05,2027-02-10,5,F9,1,24,628,-60,511
-False,Chicago,ORD,USA,wknd,263,165,59,Sat,2026-12-26,2026-12-28,2,SY,0,24,389,-32,315
-False,Salt Lake City,SLC,USA,wknd,280,306,-8,Thu,2027-04-29,2027-05-02,3,AS,1,24,617,-55,245
-False,Winnipeg,YWG,Canada,week,287,516,-44,Thu,2027-05-13,2027-05-18,5,WS,2,23,,,
-False,San Francisco,SFO,USA,wknd,298,298,0,Mon,2027-03-01,2027-03-04,3,F9,3,24,646,-54,571
-False,New York,LGA,USA,wknd,298,325,-8,Thu,2027-01-14,2027-01-17,3,F9,1,25,593,-50,509
-False,Boston,BOS,USA,wknd,305,349,-13,Mon,2027-03-01,2027-03-04,3,F9,2,23,631,-52,306
-False,Fort Lauderdale,FLL,USA,week,326,275,19,Sat,2027-03-06,2027-03-11,5,F9,1,23,498,-35,357
-False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,24,,,
-False,Seattle,SEA,USA,wknd,386,347,11,Mon,2027-02-01,2027-02-04,3,WN,1,25,521,-26,472
-False,Barcelona,BCN,Europe,week,435,769,-43,Wed,2027-01-20,2027-01-28,8,UA,2,21,,,
-False,New York,LGA,USA,week,502,381,32,Fri,2026-12-18,2026-12-25,7,F9,1,25,564,-11,306
-False,Toronto,YYZ,Canada,wknd,539,474,14,Mon,2027-01-04,2027-01-08,4,SY,1,24,,,
-False,Amsterdam,AMS,Europe,wknd,570,1143,-50,Thu,2027-01-28,2027-01-30,2,SK,2,21,,,
-False,London,LHR,Europe,week,632,939,-33,Wed,2027-03-24,2027-03-29,5,SK,2,25,,,
-False,Reykjavik,KEF,Europe,week,690,683,1,Thu,2026-12-24,2026-12-29,5,FI,0,12,,,
-False,Paris,CDG,Europe,week,1054,776,36,Tue,2027-02-16,2027-02-23,7,Delta,1,25,,,
-False,London,LHR,Europe,wknd,1170,1124,4,Fri,2027-03-12,2027-03-15,3,Southwest/Icelandair,2,22,,,
-False,Buenos Aires,EZE,South America,week,1217,1128,8,Sat,2027-01-30,2027-02-06,7,SY,3,22,,,
-False,Dublin,DUB,Europe,wknd,1846,1136,62,Fri,2027-06-11,2027-06-14,3,Air Canada,1,23,,,
+False,Orlando,MCO,USA,week,143,214,-33,Sat,2027-01-30,2027-02-06,7,F9,1,26,460,-69,338
+False,Houston,IAH,USA,week,146,289,-49,Sat,2027-01-30,2027-02-07,8,F9,1,25,537,-73,491
+False,Phoenix,PHX,USA,week,153,261,-41,Mon,2026-12-21,2026-12-26,5,SY,0,25,420,-64,279
+False,Orlando,MCO,USA,wknd,171,369,-54,Tue,2027-02-09,2027-02-13,4,F9,1,23,460,-63,338
+False,Las Vegas,LAS,USA,week,173,248,-30,Sun,2027-02-07,2027-02-12,5,F9,1,20,453,-62,305
+False,Las Vegas,LAS,USA,wknd,175,168,4,Thu,2026-12-31,2027-01-03,3,SY,0,26,411,-57,272
+False,Miami,MIA,USA,wknd,186,178,4,Sat,2027-01-16,2027-01-19,3,F9,3,26,498,-63,357
+False,Tampa,TPA,USA,wknd,189,167,13,Thu,2027-01-28,2027-01-31,3,F9,1,26,445,-58,325
+False,Chicago,ORD,USA,week,197,191,3,Tue,2027-05-04,2027-05-11,7,American,0,25,370,-47,289
+False,Nashville,BNA,USA,wknd,198,238,-17,Thu,2027-02-18,2027-02-21,3,SY,0,26,451,-56,240
+False,Fort Lauderdale,FLL,USA,week,208,278,-25,Tue,2027-03-02,2027-03-09,7,Frontier,1,24,498,-58,357
+False,Los Angeles,LAX,USA,wknd,226,290,-22,Mon,2027-02-01,2027-02-04,3,F9,2,24,634,-64,357
+False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,26,410,-44,294
+False,Phoenix,PHX,USA,wknd,232,225,3,Wed,2027-02-24,2027-02-28,4,F9,2,26,477,-51,336
+False,Austin,AUS,USA,week,232,240,-4,Tue,2027-04-27,2027-05-04,7,Frontier,1,20,505,-54,418
+False,Washington DC,DCA,USA,wknd,233,258,-10,Tue,2026-12-29,2027-01-02,4,AA,1,26,481,-52,389
+False,Austin,AUS,USA,wknd,233,340,-31,Fri,2027-02-05,2027-02-08,3,Frontier,1,24,549,-58,456
+False,Miami,MIA,USA,week,248,255,-3,Sun,2027-03-07,2027-03-12,5,F9,1,22,498,-50,357
+False,New Orleans,MSY,USA,wknd,251,335,-25,Sat,2027-02-06,2027-02-10,4,F9,1,21,628,-60,511
+False,Houston,IAH,USA,wknd,253,280,-10,Fri,2027-01-08,2027-01-10,2,F9,2,24,537,-53,491
+False,San Diego,SAN,USA,week,253,280,-10,Fri,2027-02-19,2027-02-26,7,SY,0,21,568,-55,341
+False,New Orleans,MSY,USA,week,254,245,4,Fri,2027-02-05,2027-02-10,5,F9,1,25,628,-60,511
+False,Chicago,ORD,USA,wknd,263,165,59,Sat,2026-12-26,2026-12-28,2,SY,0,25,389,-32,315
+False,San Diego,SAN,USA,wknd,272,304,-11,Thu,2027-01-21,2027-01-24,3,F9,1,22,568,-52,341
+False,Denver,DEN,USA,wknd,277,182,52,Thu,2027-01-28,2027-01-31,3,Southwest,0,24,343,-19,261
+False,Salt Lake City,SLC,USA,wknd,280,302,-7,Thu,2027-04-29,2027-05-02,3,AS,1,25,617,-55,245
+False,Winnipeg,YWG,Canada,week,287,504,-43,Thu,2027-05-13,2027-05-18,5,WS,2,24,,,
+False,San Francisco,SFO,USA,wknd,298,298,0,Mon,2027-03-01,2027-03-04,3,F9,3,25,646,-54,571
+False,New York,LGA,USA,wknd,298,325,-8,Thu,2027-01-14,2027-01-17,3,F9,1,26,593,-50,509
+False,Boston,BOS,USA,wknd,305,344,-11,Mon,2027-03-01,2027-03-04,3,F9,2,24,631,-52,306
+False,Los Angeles,LAX,USA,week,308,243,27,Mon,2027-02-08,2027-02-15,7,F9,3,25,634,-51,357
+False,Tampa,TPA,USA,week,347,188,85,Wed,2026-12-23,2026-12-30,7,F9,1,23,408,-15,271
+False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,25,,,
+False,Seattle,SEA,USA,wknd,386,347,11,Mon,2027-02-01,2027-02-04,3,WN,1,26,521,-26,472
+False,Boston,BOS,USA,week,396,318,25,Sat,2027-02-13,2027-02-20,7,Frontier,1,21,631,-37,306
+False,Barcelona,BCN,Europe,week,435,769,-43,Wed,2027-01-20,2027-01-28,8,UA,2,22,,,
+False,Dallas,DFW,USA,wknd,494,196,152,Fri,2026-12-25,2026-12-28,3,Delta,0,25,466,6,249
+False,Bogota,BOG,South America,wknd,517,775,-33,Sat,2027-02-20,2027-02-22,2,Frontier,1,21,,,
+False,Toronto,YYZ,Canada,wknd,539,474,14,Mon,2027-01-04,2027-01-08,4,SY,1,25,,,
+False,Portland,PDX,USA,wknd,552,458,21,Thu,2027-02-11,2027-02-14,3,Southwest,1,21,595,-7,312
+False,Amsterdam,AMS,Europe,wknd,570,1139,-50,Thu,2027-01-28,2027-01-30,2,SK,2,22,,,
+False,London,LHR,Europe,week,632,893,-29,Wed,2027-03-24,2027-03-29,5,SK,2,26,,,
+False,Honolulu,HNL,USA,wknd,635,723,-12,Fri,2027-04-23,2027-04-25,2,Southwest,2,21,,,
+False,Montreal,YUL,Canada,wknd,638,605,5,Sat,2027-01-09,2027-01-11,2,American,1,25,,,
+False,New York,LGA,USA,week,672,381,76,Sat,2026-12-26,2027-01-02,7,WN,1,26,564,19,306
+False,Reykjavik,KEF,Europe,week,690,690,0,Thu,2026-12-24,2026-12-29,5,FI,0,13,,,
+False,Zurich,ZRH,Europe,week,843,791,7,Wed,2027-04-28,2027-05-05,7,Air Canada,1,23,,,
+False,Athens,ATH,Europe,week,896,902,-1,Sun,2027-02-21,2027-02-28,7,KL,1,23,,,
+False,Bogota,BOG,South America,week,920,740,24,Sat,2027-01-09,2027-01-16,7,United,2,22,,,
+False,Madrid,MAD,Europe,wknd,1061,835,27,Fri,2027-03-05,2027-03-08,3,United,2,21,,,
+False,Lima,LIM,South America,wknd,1127,1016,11,Thu,2027-06-03,2027-06-06,3,Air Canada/Avianca,2,22,,,
+False,Buenos Aires,EZE,South America,week,1217,1136,7,Sat,2027-01-30,2027-02-06,7,SY,3,23,,,
+False,Sao Paulo,GRU,South America,week,1406,1342,5,Sat,2027-05-22,2027-05-29,7,United/COPA,2,22,,,
