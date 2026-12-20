@@ -1,9 +1,7 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Amsterdam,AMS,Europe,wknd,570,1135,-50,Thu,2027-01-28,2027-01-30,2,SK,2,23,,,
-False,Houston,IAH,USA,week,146,279,-48,Sat,2027-01-30,2027-02-07,8,F9,1,26,537,-73,491
-False,Winnipeg,YWG,Canada,week,287,492,-42,Thu,2027-05-13,2027-05-18,5,WS,2,25,,,
-False,Phoenix,PHX,USA,week,151,250,-40,Thu,2027-02-11,2027-02-16,5,F9,1,26,477,-68,336
-False,Orlando,MCO,USA,week,143,201,-29,Sat,2027-01-30,2027-02-06,7,F9,1,27,460,-69,338
-False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,26,,,
-False,New Orleans,MSY,USA,wknd,251,318,-21,Sat,2027-02-06,2027-02-10,4,F9,1,22,628,-60,511
-False,Fort Myers,RSW,USA,wknd,231,290,-20,Tue,2027-06-01,2027-06-04,3,SY,0,27,410,-44,294
+False,Amsterdam,AMS,Europe,wknd,570,1132,-50,Thu,2027-01-28,2027-01-30,2,SK,2,24,,,
+False,Houston,IAH,USA,week,146,269,-46,Sat,2027-01-30,2027-02-07,8,F9,1,27,537,-73,491
+False,Winnipeg,YWG,Canada,week,287,474,-40,Thu,2027-05-13,2027-05-18,5,WS,2,26,,,
+False,Phoenix,PHX,USA,week,151,239,-37,Thu,2027-02-11,2027-02-16,5,F9,1,27,477,-68,336
+False,Orlando,MCO,USA,week,113,176,-36,Sat,2027-01-30,2027-02-06,7,F9,1,28,460,-75,338
+False,Toronto,YYZ,Canada,week,360,476,-24,Tue,2027-02-02,2027-02-08,6,F9,2,27,,,
