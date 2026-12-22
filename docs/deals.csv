@@ -1,9 +1,11 @@
 watched,city,dest,region,kind,price,typical,pct_vs_typical,depart_day,depart,return,nights,airlines,stops,history_days,dot_avg,pct_vs_dot,dot_low
-False,Fort Lauderdale,FLL,USA,wknd,147,309,-52,Fri,2027-01-22,2027-01-25,3,F9,1,23,498,-70,357
-False,Houston,IAH,USA,week,146,269,-46,Sat,2027-01-30,2027-02-07,8,F9,1,28,537,-73,491
-False,Winnipeg,YWG,Canada,week,287,457,-37,Thu,2027-05-13,2027-05-18,5,WS,2,27,,,
-False,Phoenix,PHX,USA,week,151,231,-35,Thu,2027-02-11,2027-02-16,5,F9,1,28,477,-68,336
-False,New York,LGA,USA,wknd,208,315,-34,Wed,2027-01-20,2027-01-22,2,F9,2,29,593,-65,509
-False,Honolulu,HNL,USA,wknd,513,722,-29,Sat,2027-02-06,2027-02-08,2,United,2,22,,,
-False,Orlando,MCO,USA,week,113,152,-26,Sat,2027-01-30,2027-02-06,7,F9,1,29,460,-75,338
-False,San Francisco,SFO,USA,week,253,326,-22,Mon,2027-02-01,2027-02-07,6,F9,2,20,646,-61,571
+False,Fort Lauderdale,FLL,USA,wknd,147,309,-52,Fri,2027-01-22,2027-01-25,3,F9,1,24,498,-70,357
+False,Houston,IAH,USA,week,136,269,-49,Sat,2027-02-20,2027-02-28,8,F9,1,29,537,-75,491
+False,Miami,MIA,USA,week,141,252,-44,Sat,2027-02-20,2027-02-28,8,F9,1,26,498,-72,357
+False,Los Angeles,LAX,USA,week,182,302,-40,Wed,2027-04-07,2027-04-14,7,Frontier,1,29,538,-66,301
+False,Dallas,DFW,USA,week,120,194,-38,Tue,2027-02-16,2027-02-23,7,Frontier,1,24,550,-78,371
+False,New York,LGA,USA,wknd,208,309,-33,Wed,2027-01-20,2027-01-22,2,F9,2,30,593,-65,509
+False,Phoenix,PHX,USA,week,151,223,-32,Thu,2027-02-11,2027-02-16,5,F9,1,29,477,-68,336
+False,Dallas,DFW,USA,wknd,147,204,-28,Thu,2027-01-07,2027-01-10,3,F9,0,28,550,-73,371
+False,Orlando,MCO,USA,week,113,152,-26,Sat,2027-01-30,2027-02-06,7,F9,1,30,460,-75,338
+False,San Francisco,SFO,USA,week,253,324,-22,Mon,2027-02-01,2027-02-07,6,F9,2,21,646,-61,571
